@@ -8,7 +8,7 @@ Para comenzar debe clonar el repositorio.
 
 3. Copia la dirección URL del repositorio.
 
-* Para clonar el repositorio con HTTPS, en "HTTPS", hacer clic en los cuadrados superpuestos o simplemente copiar la URL con el Ratón.
+ * Para clonar el repositorio con HTTPS, en "HTTPS", hacer clic en los cuadrados superpuestos o simplemente copiar la URL con el Ratón.
 
 4. Abrir Git Bash o utilizar la consola Bash en su IDE de preferencia.
 
@@ -32,4 +32,4 @@ Dentro del entorno de desarrollo, dirigirse al archivo **application.properties*
 En la primer línea debe cambiar "postgres" por su usuario administrador.
 En la segunda línea debe cambiar "pass" por la contraseña que haya utilizado para su administrador. 
 
-Modificadas las líneas, para ejecutar el código se debe dirigir a la carpeta **TallerMecanico** ,y luego al archivo **TallerMecanicoApplication** .Correrlo. 
+Modificadas las líneas, para ejecutar el código se debe dirigir a la carpeta **TallerMecanico**, y luego al archivo **TallerMecanicoApplication**. Correrlo. 
