@@ -15,4 +15,7 @@
 * [Listado de historias de usuario](Historias-de-Usuario)
 ----------------
 #### Verificaciones 
-* [Listado de verificaciones hechas](Verificaciones)
+* [Demostración de algunas verificaciones](Verificaciones)
+----------------
+#### Trabajo en ramas
+* [Explicación del trabajo en ramas](Ramas)
