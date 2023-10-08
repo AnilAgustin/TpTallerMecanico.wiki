@@ -1,6 +1,6 @@
-# Diseño UML de la solución
+# Diseño de la solución
 
-Para realizar este proyecto se han utilizado dos diagramas y asi construir las vistas necesarias para trabajar en el sistema. 
+En este proyecto se han utilizado dos diagramas para así construir las vistas necesarias para trabajar en el sistema. 
 Los diagramas utilizados fueron:
 * Diagrama de Clases.
 * Diagrama de Entidad Relación (DER).
