@@ -6,7 +6,7 @@
 ----------------
 * [Detalles de la Arquitectura](Arquitectura-del-Sistema)
 ----------------
-* [Vistas de diseño de la solución](Diseño)
+* [Diagramas utilizados para la solución](Diseño)
 ----------------
 * [Listado de historias de usuario](Historias-de-Usuario)
 ----------------
