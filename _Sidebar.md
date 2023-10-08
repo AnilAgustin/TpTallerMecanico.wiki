@@ -5,7 +5,7 @@
 * [Como trabajar con este repositorio](Guía-de-Uso)
 ----------------
 #### Arquitectura del sistema
-[Detalles de la Arquitectura](Arquitectura-del-Sistema)
+* [Detalles de la Arquitectura](Arquitectura-del-Sistema)
 ----------------
 #### Diseño
 * [Diseño UML de la solución](Diseño)
