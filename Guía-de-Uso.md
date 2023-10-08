@@ -35,3 +35,10 @@ En la primer línea debe cambiar "postgres" por su usuario administrador.
 En la segunda línea debe cambiar "pass" por la contraseña que haya utilizado para su administrador. 
 
 Modificadas las líneas, para ejecutar el código se debe dirigir a la carpeta **_TallerMecanico_**, y luego al archivo **_TallerMecanicoApplication_**. Correrlo. 
+
+***
+### Trabajo con imágenes
+
+Como el sistema cuenta con el soporte para imágenes, se deberá crear una carpeta llamada "TPTaller" en el disco local C.
+
+Luego dentro de la carpeta creada, se deberá crear otra carpeta llamada "Recursos" en donde se guardarán las imágenes subidas por los usuarios. 
