@@ -1,1 +1,35 @@
 ### Como trabajar con este repositorio
+
+Para comenzar debe clonar el repositorio.
+
+1. En GitHub.com, se debe navegar a la página principal del repositorio.
+
+2. Encima de la lista de archivos, hacer clic en el botón de color verde "Código".
+
+3. Copia la dirección URL del repositorio.
+
+* Para clonar el repositorio con HTTPS, en "HTTPS", hacer clic en los cuadrados superpuestos o simplemente copiar la URL con el Ratón.
+
+4. Abrir Git Bash o utilizar la consola Bash en su IDE de preferencia.
+
+5. Cambiar el directorio de trabajo actual a la ubicación en donde quieres clonar el directorio.
+
+6. Escriba **git clone** y pegue la dirección URL que ha copiado antes.
+
+`git clone https://github.com/SU-NOMBRE/NOMBRE-REPOSITORIO`
+
+Y listo, ya debería de tener el repositorio clonado. 
+
+### Como ejecutar el código
+
+Para comenzar con la ejecución del código, primero se deben modificar algunas variables acerca de nuestra información relacionada a la base de datos PostgreSQL. 
+
+Dentro del entorno de desarrollo, dirigirse al archivo **application.properties** en la carpeta Resources y modificar las siguientes líneas:
+
+`spring.datasource.username=postgres
+spring.datasource.password=pass`
+
+En la primer línea debe cambiar "postgres" por su usuario administrador.
+En la segunda línea debe cambiar "pass" por la contraseña que haya utilizado para su administrador. 
+
+Modificadas las líneas, para ejecutar el código se debe dirigir al archivo **TallerMecanicoApplication**
