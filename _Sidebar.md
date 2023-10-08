@@ -1,5 +1,5 @@
 #### Info general 
-* Información general del proyecto 
+* [Información general del proyecto] (Info-general) 
 ----------------
 #### Guía de uso
 * Como trabajar con este repositorio
