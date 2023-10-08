@@ -1,4 +1,4 @@
-##Contexto del trabajo
+## Contexto del trabajo
 
 El trabajo presente se está realizando con respecto a la gestión de un taller mecánico. 
 
