@@ -42,3 +42,5 @@ Modificadas las líneas, para ejecutar el código se debe dirigir a la carpeta *
 Como el sistema cuenta con el soporte para imágenes, se deberá crear una carpeta llamada "TPTaller" en el disco local C.
 
 Luego dentro de la carpeta creada, se deberá crear otra carpeta llamada "Recursos" en donde se guardarán las imágenes subidas por los usuarios. 
+
+La ruta que direccione a la carpeta Recursos debería verse de esta manera: _C:/TPTaller/Recursos_
