@@ -26,10 +26,10 @@ Para comenzar con la ejecución del código, primero se deben modificar algunas 
 
 Dentro del entorno de desarrollo, dirigirse al archivo **application.properties** en la carpeta Resources y modificar las siguientes líneas:
 
-`spring.datasource.username=postgres
-spring.datasource.password=pass`
+`spring.datasource.username=postgres`
+`spring.datasource.password=pass`
 
 En la primer línea debe cambiar "postgres" por su usuario administrador.
 En la segunda línea debe cambiar "pass" por la contraseña que haya utilizado para su administrador. 
 
-Modificadas las líneas, para ejecutar el código se debe dirigir al archivo **TallerMecanicoApplication**
+Modificadas las líneas, para ejecutar el código se debe dirigir a la carpeta **TallerMecanico** ,y luego al archivo **TallerMecanicoApplication** .Correrlo. 
