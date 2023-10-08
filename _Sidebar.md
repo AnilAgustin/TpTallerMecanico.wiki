@@ -2,18 +2,16 @@
 * [Información general del proyecto](Info-general) 
 ----------------
 #### Guía de uso
-* Como trabajar con este repositorio
+* [Como trabajar con este repositorio](Guía-de-Uso)
 ----------------
 #### Arquitectura del sistema
-* Aspectos técnicos  
-* Requisitos del entorno de desarrollo 
-* Listado de componentes
+[Detalles de la Arquitectura](Arquitectura-del-Sistema)
 ----------------
 #### Diseño
-* Diseño UML de la solución
+* [Diseño UML de la solución](Diseño)
 ----------------
 #### Historias de Usuario
-* Listado de historias de usuario
+* [Listado de historias de usuario](Historias-de-Usuario)
 ----------------
 #### Verificaciones 
-* Listado de verificaciones hechas
+* [Listado de verificaciones hechas](Verificaciones)
