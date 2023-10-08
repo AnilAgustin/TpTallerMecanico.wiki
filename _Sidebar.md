@@ -1,7 +1,3 @@
-#### Inicio 
-* [Objetivo del proyecto](wiki#objetivo-del-proyecto) 
-* [Integrantes](wiki#integrantes) 
-----------------
 
 #### Info general 
 * [Información general del proyecto](Info-general) 
