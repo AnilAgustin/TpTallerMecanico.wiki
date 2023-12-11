@@ -1,2 +1,28 @@
-Explicar estadísticas y capturas
- 
+### Estadística Ingresos Mensuales
+
+Haciendo uso del botón _Estadísticas Ingresos Mensuales_ se puede seleccionar un año especifico y se mostrará el ingreso por mes, la cantidad de ordenes realizadas en cada mes y el porcentaje que representa el ingreso de ese mes sobre el total anual.
+También se puede ver un grafico de torta que muestra el porcentaje de ingreso por mes. 
+
+Si en un mes no hay ordenes o ingreso asociado, este no será mostrado en el grafico ni en la tabla. 
+
+***
+![Ingresos mensuales](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/11c2fa1c-4c26-4604-bfb4-08a31b3869a8)
+***
+![Ingresos mensuales 2](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/dadc990f-3547-4c61-a01a-1dea4ee6b768)
+
+
+***
+### Estadística Servicios
+
+Haciendo uso del botón _Estadísticas por Servicios_ se puede seleccionar un periodo de tiempo, en donde se mostrará el periodo seleccionado, el servicio que más recaudo, y el servicio más solicitado. 
+También se muestra una tabla y gráfico de torta con todos los servicios realizados, la cantidad, los ingresos acorde al servicio y el porcentaje que representa ese servicio sobre el total de ingresos. 
+
+Por otro lado se puede filtrar por técnicos para ver estadísticas relacionadas al mismo.   
+***
+![Servicios](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/c148de70-4705-46fa-ae5a-a435841fde89)
+***
+![Servicios 2](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/39e3d9f3-ded3-4f05-9649-979ac976321e)
+***
+![Servicios 3](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/29ba8f66-1643-4f6d-9e25-422dcb65a2fe)
+
+
