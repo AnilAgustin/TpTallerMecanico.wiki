@@ -1,5 +1,7 @@
 ## Acceso Rápido
 
+* [Inicio](wiki) 
+----------------
 * [Información general del proyecto](Info-general) 
 ----------------
 * [Como trabajar con este repositorio](Guía-de-Uso)
