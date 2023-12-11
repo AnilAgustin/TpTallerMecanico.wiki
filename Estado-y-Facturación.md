@@ -22,8 +22,7 @@ Ejemplo de factura:
 
 ![ejemplo factura](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/573a0468-afea-43aa-ba59-050c17090da8)
 ***
-
-
-
 ### Captura del funcionamiento
 A continuación, a modo de ejemplo se mostrará el momento en donde la orden cambia a estado _Completada_, aparece el botón _Facturar_, se realiza la impresión del documento PDF y se cambia el estado de la Orden a _Facturada_
+
+![video_ordenes](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/3fc73e06-dee9-475f-8c2c-9f2b2f4295fa)
