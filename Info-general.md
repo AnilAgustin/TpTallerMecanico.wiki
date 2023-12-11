@@ -15,4 +15,6 @@ Tu tarea consiste en implementar un sistema de gestión integral para Autos S.A.
 * Informes y estadísticas"
 
 
-Hasta el momento se han realizado la Gestión de Clientes, Gestión de órdenes de trabajo y la Gestión de registros de vehiculos. 
+Se han realizado la Gestión de Clientes, Gestión de órdenes de trabajo, Gestión de registros de vehículos y Gestión de Informes y Estadísticas. 
+
+No se ha trabajado con la Gestión de Stock.  
