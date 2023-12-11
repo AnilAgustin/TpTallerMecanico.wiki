@@ -15,3 +15,10 @@
 * [Explicación del trabajo en ramas](Ramas)
 ----------------
 * [Herramientas de Control](Herramientas-de-Control)
+----------------
+* [Estadisticas](Estadísticas)
+----------------
+* [Estado y Facturación](Estado-y-Facturación)
+
+
+
