@@ -24,7 +24,7 @@ Ejemplo de uno de los test realizados que comprueba que el método calcularSubto
 Test de Cantidad Vacío y Límite: Este test verifica la integridad del campo al asegurarse de que no esté vacío y que no supere el límite establecido de 300 caracteres.
 
 Test de Total sin Impuesto:
-Este test compara el valor total sin impuesto con el subtotal, teniendo en cuenta la información asociada a la orden. Ambos valores deberían ser idénticos como parte de la verificación de la coherencia de los cálculos.
+Este test compara el valor total sin impuesto con la suma de los subtotales pertenecientes a la orden. Ambos valores deberían ser idénticos como parte de la verificación de la coherencia de los cálculos.
 
 Test Técnico:
-El test técnico se encarga de validar la entrada de datos en un campo específico, asegurándose de que no contenga números y que no esté vacío. La integridad del campo se evalúa en función de estas condiciones, garantizando la calidad y consistencia de la información ingresada.
+El test técnico se encarga de validar la entrada de datos en un campo específico, asegurándose de que no contenga números y que no esté vacío. La integridad del campo se evalúa en función de estas condiciones, garantizando la calidad y consistencia de la información ingresada. Ademas, se testea si un objeto Tecnico realmente se almacena en la base de datos o no.
