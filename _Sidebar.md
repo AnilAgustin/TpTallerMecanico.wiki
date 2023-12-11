@@ -13,3 +13,5 @@
 * [Demostración de algunas verificaciones](Verificaciones)
 ----------------
 * [Explicación del trabajo en ramas](Ramas)
+----------------
+* [Herramientas de Control](Herramientas de Control)
