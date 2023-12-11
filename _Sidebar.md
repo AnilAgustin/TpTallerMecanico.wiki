@@ -1,6 +1,6 @@
 ## Acceso Rápido
 
-* [Inicio](wiki) 
+* [Inicio](Home) 
 ----------------
 * [Información general del proyecto](Info-general) 
 ----------------
@@ -18,7 +18,7 @@
 ----------------
 * [Herramientas de Control](Herramientas-de-Control)
 ----------------
-* [Estadisticas](Estadísticas)
+* [Estadísticas](Estadísticas)
 ----------------
 * [Estado y Facturación](Estado-y-Facturación)
 ----------------
