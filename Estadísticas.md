@@ -1,0 +1,2 @@
+Explicar estadísticas y capturas
+ 
