@@ -19,10 +19,11 @@ También se muestra una tabla y gráfico de torta con todos los servicios realiz
 
 Por otro lado se puede filtrar por técnicos para ver estadísticas relacionadas al mismo.   
 ***
-![Servicios](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/c148de70-4705-46fa-ae5a-a435841fde89)
+![est_serv_1](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/a8b7788c-407e-45d7-a077-c9470aaf1bcd)
 ***
-![Servicios 2](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/39e3d9f3-ded3-4f05-9649-979ac976321e)
+![est_serv_2](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/74bbe053-2504-412c-a46d-91adb06fec90)
 ***
-![Servicios 3](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/29ba8f66-1643-4f6d-9e25-422dcb65a2fe)
-
+![est_serv_3](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/2b71f10a-b0f4-4a9b-bcd5-b1a62ab5d91b)
+***
+![est_serv_4](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/8419cc93-3a09-4f52-9978-b98e9dfe1891)
 
