@@ -34,6 +34,8 @@ Dentro del mismo se debe configurar el usuario y contraseña correspondiente a l
 
 Modificadas las líneas, para ejecutar el código se debe dirigir a la carpeta **_TallerMecanico_**, y luego al archivo **_TallerMecanicoApplication_**. Correrlo. 
 
+![Captura de pantalla 2023-12-14 153958](https://github.com/AnilAgustin/TpTallerMecanico/assets/142526914/287afa84-893b-4bc4-afc6-703998d04092)
+
 ***
 ### Trabajo con imágenes
 
