@@ -11,7 +11,7 @@ Estados por los que puede pasar la Orden:
 * Facturada: se ha generado la factura electrónica y ya no se puede modificar la información de la orden.  
 
 ***
-# Facturación Electrónica
+# Facturación 
 
 Cuando un técnico termina de trabajar en una orden y el cliente se presenta al local para abonar los servicios, la persona encargada debe cambiar el estado de la orden a _Completada_. Aquí es cuando se habilita un botón _Facturar_, el cual va a permitir la impresión de un documento PDF en donde se detalla el nombre de cliente, fecha de emisión del documento, junto a una tabla donde se aclaran los servicios realizados, la cantidad de cada uno y el importe asociado.
 
@@ -20,7 +20,8 @@ Solamente se permitirá facturar cuando existan detalles asociados a la orden, y
 
 Ejemplo de factura:
 
-![ejemplo factura](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/573a0468-afea-43aa-ba59-050c17090da8)
+***
+![factura tp](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/846cfd0e-d254-416f-b7bd-c76b630cfcdc)
 ***
 ### Captura del funcionamiento
 A continuación, a modo de ejemplo se mostrará el momento en donde la orden cambia a estado _Completada_, aparece el botón _Facturar_, se realiza la impresión del documento PDF y se cambia el estado de la Orden a _Facturada_
