@@ -44,3 +44,15 @@ Como el sistema cuenta con el soporte para imágenes, se deberá crear una carpe
 Luego dentro de la carpeta creada, se deberá crear otra carpeta llamada "Recursos" en donde se guardarán las imágenes subidas por los usuarios. 
 
 La ruta que direccione a la carpeta Recursos debería verse de esta manera: _C:/TPTaller/Recursos_
+
+***
+### Archivo application.properties (Base de Datos)
+
+El archivo se encuentra en la siguiente ruta:
+
+![Captura de pantalla 2023-12-14 152658](https://github.com/AnilAgustin/TpTallerMecanico/assets/142526914/fb26eb6b-827a-4e81-872f-7276c30db6e5)
+
+Dentro del mismo se debe configurar el usuario y contraseña correspondiente a la base de datos de la persona que este utilizando el programa. Concretamente se debe modificar **_spring.datasource.username_** (hace referencia al usuario) y **_spring.datasource.password_** (hace referencia a la contraseña). En este caso es la linea 3 y 4 del código.
+
+![Captura de pantalla 2023-12-14 152915](https://github.com/AnilAgustin/TpTallerMecanico/assets/142526914/58ece411-97e8-4f3d-8806-dc971b3f4c70)
+
