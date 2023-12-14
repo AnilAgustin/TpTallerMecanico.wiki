@@ -14,7 +14,7 @@ Si en un mes no hay ordenes o ingreso asociado, este no será mostrado en el gra
 ***
 ### Estadística Servicios
 
-Haciendo uso del botón _Estadísticas por Servicios_ se puede seleccionar un periodo de tiempo, en donde se mostrará el periodo seleccionado, el servicio que más recaudo, y el servicio más solicitado. 
+Haciendo uso del botón _Estadísticas por Servicios_ se puede seleccionar un periodo de tiempo, en donde se mostrará el periodo seleccionado, la cantidad total de servicios realizados en este, el servicio que más recaudo, y el servicio más solicitado. 
 También se muestra una tabla y gráfico de torta con todos los servicios realizados, la cantidad, los ingresos acorde al servicio y el porcentaje que representa ese servicio sobre el total de ingresos. 
 
 Por otro lado se puede filtrar por técnicos para ver estadísticas relacionadas al mismo.   
