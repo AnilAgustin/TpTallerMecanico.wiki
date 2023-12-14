@@ -10,6 +10,10 @@ Estados por los que puede pasar la Orden:
 * Completada: el técnico ya ha terminado de trabajar en la orden y se encuentra lista para ser facturada.
 * Facturada: se ha generado la factura electrónica y ya no se puede modificar la información de la orden.  
 
+Aqui se adjunta el diagrama:
+
+![Captura de pantalla 2023-12-14 161655](https://github.com/AnilAgustin/TpTallerMecanico/assets/142526914/bf8bb4ef-fffe-44ef-a2a7-c10f2e306a6a)
+
 ***
 # Facturación 
 
