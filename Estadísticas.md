@@ -6,7 +6,7 @@ También se puede ver un grafico de torta que muestra el porcentaje de ingreso p
 Si en un mes no hay ordenes o ingreso asociado, este no será mostrado en el grafico ni en la tabla. 
 
 ***
-![Ingresos mensuales](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/11c2fa1c-4c26-4604-bfb4-08a31b3869a8)
+![est_1](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/8e7ff96b-41aa-4911-8a3e-13658504442b)
 ***
 ![Ingresos mensuales 2](https://github.com/AnilAgustin/TpTallerMecanico/assets/73183262/dadc990f-3547-4c61-a01a-1dea4ee6b768)
 
@@ -19,7 +19,7 @@ También se muestra una tabla y gráfico de torta con todos los servicios realiz
 
 Por otro lado se puede filtrar por técnicos para ver estadísticas relacionadas al mismo.   
 ***
-![est_serv_1](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/a8b7788c-407e-45d7-a077-c9470aaf1bcd)
+![est_serv_1](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/d58a9dfd-7f4d-4167-bd94-627340d36ad9)
 ***
 ![est_serv_2](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/74bbe053-2504-412c-a46d-91adb06fec90)
 ***
