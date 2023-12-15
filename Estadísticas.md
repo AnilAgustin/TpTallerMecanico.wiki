@@ -27,3 +27,7 @@ Por otro lado se puede filtrar por técnicos para ver estadísticas relacionadas
 ***
 ![est_serv_4](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/8419cc93-3a09-4f52-9978-b98e9dfe1891)
 
+***
+### Impresión PDF
+
+En ambas paginas de estadísticas hay un botón que da la posibilidad de imprimir estas mismas en formato PDF
