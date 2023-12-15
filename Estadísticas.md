@@ -30,4 +30,4 @@ Por otro lado se puede filtrar por técnicos para ver estadísticas relacionadas
 ***
 ### Impresión PDF
 
-En ambas paginas de estadísticas hay un botón que da la posibilidad de imprimir estas mismas en formato PDF
+Se ha incorporado un botón _Imprimir como PDF_ en ambas paginas de estadísticas que da la posibilidad de guardar los gráficos y tablas asociadas, junto a sus datos correspondientes, en un documento PDF.
