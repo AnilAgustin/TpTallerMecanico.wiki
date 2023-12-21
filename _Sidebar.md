@@ -16,7 +16,7 @@
 ----------------
 * [Explicación del trabajo en ramas](Ramas)
 ----------------
-*[Capturas de interfaz grafica](Capturas-de-interfaz-grafica)
+* [Capturas de interfaz grafica](Capturas-de-interfaz-grafica)
 ----------------
 * [Herramientas de Control](Herramientas-de-Control)
 ----------------
